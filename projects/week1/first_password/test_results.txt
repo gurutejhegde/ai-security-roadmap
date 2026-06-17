@@ -1,0 +1,64 @@
+Password Audit Tool Test Results
+================================
+
+Password: password123
+
+Score: 3/5
+Strength: Medium
+
+Issues:
+- Add at least one uppercase letter
+- Add at least one special character
+
+
+-------------------------------
+
+
+Password: MyPass@2024
+
+Score: 5/5
+Strength: Strong
+
+No issues found. Password looks good!
+
+
+-------------------------------
+
+
+Password: abc
+
+Score: 1/5
+Strength: Weak
+
+Issues:
+- Password should be at least 8 characters long
+- Add at least one uppercase letter
+- Add at least one number
+- Add at least one special character
+
+
+-------------------------------
+
+
+Password: qwerty
+
+Score: 0/5
+Strength: Weak
+
+Issues:
+- Password should be at least 8 characters long
+- Add at least one uppercase letter
+- Add at least one number
+- Add at least one special character
+- Password is a commonly used weak password
+
+
+-------------------------------
+
+
+Password: Hello@12345
+
+Score: 5/5
+Strength: Strong
+
+No issues found. Password looks good!
